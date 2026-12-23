@@ -1,0 +1,867 @@
+
+/* =====================================================
+   QUICKBITE HUB - MAIN STYLESHEET
+   Original Design: Cream, Pale Green, Navy and Coral Red
+===================================================== */
+
+
+/* =====================================================
+   1. GENERAL STYLES
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    text-align: center;
+    background-color: #fff8ef;
+    color: #111;
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   2. HERO SECTION
+===================================================== */
+
+.hero {
+    background-color: #f0f8ef;
+    padding: 55px 20px;
+}
+
+.hero h1 {
+    color: #e63946;
+    font-size: 44px;
+    margin: 20px 0 25px;
+}
+
+.hero h3 {
+    font-size: 22px;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+
+/* =====================================================
+   3. NAVIGATION
+===================================================== */
+
+nav {
+    background-color: #fff8ef;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    display: inline-block;
+    color: #1d3557;
+    text-decoration: none;
+    border: 3px solid #1d3557;
+    border-radius: 7px;
+    padding: 10px 22px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #1d3557;
+    color: white;
+}
+
+
+/* =====================================================
+   4. GENERAL BUTTONS
+===================================================== */
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 10px;
+    background-color: #e63946;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #d62828;
+    transform: translateY(-3px);
+}
+
+
+/* =====================================================
+   5. HOMEPAGE - FEATURED DISHES
+===================================================== */
+
+.featured {
+    padding: 35px 20px 40px;
+}
+
+.featured h2 {
+    color: #e63946;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.featured-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+
+/* =====================================================
+   6. FOOD CARDS
+===================================================== */
+
+.card {
+    background-color: white;
+    padding: 25px 15px;
+    width: 300px;
+    min-height: 240px;
+    border: 1px solid #ddd;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+.card h3 {
+    font-size: 25px;
+    margin: 15px 0 20px;
+}
+
+.card p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.card h4 {
+    color: #e63946;
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+
+/* =====================================================
+   7. MENU PAGE
+===================================================== */
+
+.menu-container {
+    padding: 35px 20px;
+}
+
+.menu-container h2 {
+    color: #e63946;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.menu-container > p {
+    font-size: 18px;
+}
+
+.menu-grid {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-top: 30px;
+}
+
+.menu-card {
+    background-color: white;
+    width: 300px;
+    padding: 25px 20px;
+    border: 1px solid #ddd;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+.menu-card h3 {
+    font-size: 24px;
+    margin: 12px 0;
+}
+
+.menu-card p {
+    font-size: 17px;
+}
+
+.menu-card h4 {
+    color: #e63946;
+    font-size: 21px;
+    margin: 15px 0;
+}
+
+.food-placeholder {
+    font-size: 45px;
+}
+
+
+/* =====================================================
+   8. LOGIN AND REGISTRATION FORMS
+===================================================== */
+
+.form-container {
+    background-color: white;
+    width: 92%;
+    max-width: 430px;
+    margin: 45px auto;
+    padding: 35px;
+    border: 1px solid #e5ded5;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.form-container h2 {
+    color: #e63946;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.form-container p {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+/* Form layout */
+
+.form-container form {
+    width: 100%;
+    margin-top: 25px;
+}
+
+/* Input fields */
+
+.form-container input,
+.form-container textarea,
+.form-container select {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-height: 48px;
+    margin: 0 0 18px 0;
+    padding: 12px 15px;
+    border: 1px solid #d6d6d6;
+    border-radius: 8px;
+    background-color: #fffdfb;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Input focus */
+
+.form-container input:focus,
+.form-container textarea:focus,
+.form-container select:focus {
+    border-color: #e63946;
+    box-shadow: 0 0 5px rgba(230, 57, 70, 0.2);
+}
+
+/* Form submit buttons */
+
+.form-container button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 8px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-container button:hover {
+    background-color: #d62828;
+    transform: translateY(-2px);
+}
+
+/* Form links */
+
+.form-container a {
+    color: #e63946;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.form-container a:hover {
+    text-decoration: underline;
+}
+
+/* Password guidance */
+
+.password-rules {
+    background-color: #f0f8ef;
+    border-left: 4px solid #e63946;
+    padding: 12px;
+    margin: 10px 0 18px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.password-rules ul {
+    padding-left: 22px;
+}
+
+/* Error messages */
+
+.error-message {
+    background-color: #ffe5e5;
+    color: #b42318;
+    padding: 12px;
+    margin: 15px auto;
+    border-radius: 7px;
+}
+
+/* Success messages */
+
+.success-message {
+    background-color: #e2f3df;
+    color: #27632a;
+    padding: 12px;
+    margin: 15px auto;
+    border-radius: 7px;
+}
+
+
+/* =====================================================
+   9. CUSTOMER DASHBOARD
+===================================================== */
+
+.dashboard-container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.dashboard-container h2,
+.dashboard-container h3 {
+    color: #e63946;
+    margin-bottom: 15px;
+}
+
+.dashboard-container p {
+    margin: 12px 0;
+}
+
+
+/* =====================================================
+   10. DASHBOARD TABLE
+===================================================== */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 25px auto;
+}
+
+table {
+    width: 100%;
+    min-width: 650px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+table th {
+    background-color: #e63946;
+    color: white;
+    padding: 14px;
+}
+
+table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+table tr:nth-child(even) {
+    background-color: #fff8ef;
+}
+
+.dashboard-container .btn {
+    background-color: #e63946;
+    color: white;
+}
+
+.dashboard-container .btn:hover {
+    background-color: #d62828;
+}
+
+
+/* =====================================================
+   11. FOOTER
+===================================================== */
+
+footer {
+    background-color: #f0f8ef;
+    color: #1d3557;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+/* =====================================================
+   12. MOBILE RESPONSIVENESS
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .hero {
+        padding: 35px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h3 {
+        font-size: 18px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 15px;
+        padding: 8px 12px;
+    }
+
+    .card,
+    .menu-card {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .form-container {
+        width: 94%;
+        padding: 25px 20px;
+    }
+
+    .featured h2,
+    .menu-container h2 {
+        font-size: 27px;
+    }
+
+    .dashboard-container {
+        width: 100%;
+        padding: 10px;
+    }
+
+    table {
+        min-width: 650px;
+    }
+}
+
+
+/* =================================
+   UNIQUE QUICKBITE REGISTRATION
+================================= */
+
+.register-page {
+    background: #fff8ef;
+}
+
+.register-header {
+    background: #f0f8ef;
+    padding: 15px;
+}
+
+.register-header h1 {
+    color: #e63946;
+    margin-bottom: 12px;
+}
+
+.register-layout {
+    width: 92%;
+    max-width: 1000px;
+    margin: 35px auto;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.09);
+}
+
+.register-welcome {
+    background: #f0f8ef;
+    padding: 45px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+.welcome-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.register-welcome h2 {
+    color: #e63946;
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.register-welcome p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.register-welcome span {
+    color: #1d3557;
+    font-weight: bold;
+}
+
+.register-form-panel {
+    padding: 35px;
+    text-align: left;
+}
+
+.register-heading {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.register-heading h2 {
+    color: #e63946;
+    font-size: 28px;
+}
+
+.register-heading p {
+    color: #666;
+    margin-top: 5px;
+}
+
+.register-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.register-field label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #1d3557;
+}
+
+.register-field input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 14px;
+    background: #fffdfb;
+}
+
+.register-field input:focus {
+    outline: none;
+    border-color: #e63946;
+    box-shadow: 0 0 4px rgba(230,57,70,0.2);
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.password-rules {
+    background: #f0f8ef;
+    padding: 10px 13px;
+    border-left: 4px solid #e63946;
+    border-radius: 5px;
+    margin: 17px 0;
+    font-size: 13px;
+}
+
+.password-rules strong,
+.password-rules span {
+    display: block;
+}
+
+.password-rules span {
+    margin-top: 4px;
+    line-height: 1.5;
+}
+
+.register-form-panel button {
+    width: 100%;
+    padding: 13px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-form-panel button:hover {
+    background: #d62828;
+}
+
+.register-login {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+.register-login a {
+    color: #e63946;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+    .register-layout {
+        grid-template-columns: 1fr;
+        margin: 20px auto;
+    }
+
+    .register-welcome {
+        padding: 25px;
+        text-align: center;
+    }
+
+    .register-welcome h2 {
+        font-size: 27px;
+    }
+
+    .welcome-icon {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    .register-form-panel {
+        padding: 25px 20px;
+    }
+
+    .register-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+}
+
+
+/* =================================
+   QUICKBITE LOGIN DESIGN
+================================= */
+
+.login-layout {
+    width: 92%;
+    max-width: 850px;
+    margin: 45px auto;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.09);
+}
+
+.login-welcome {
+    background: #f0f8ef;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+.login-welcome h2 {
+    color: #e63946;
+    font-size: 34px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.login-welcome p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.login-welcome span {
+    color: #1d3557;
+    font-weight: bold;
+}
+
+.login-form-panel {
+    padding: 45px 35px;
+    text-align: left;
+}
+
+.login-field {
+    margin-bottom: 22px;
+}
+
+.login-field label {
+    display: block;
+    font-weight: bold;
+    color: #1d3557;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+.login-field input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #fffdfb;
+}
+
+.login-field input:focus {
+    outline: none;
+    border-color: #e63946;
+    box-shadow: 0 0 5px rgba(230,57,70,0.2);
+}
+
+.login-form-panel button {
+    width: 100%;
+    padding: 14px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-form-panel button:hover {
+    background: #d62828;
+}
+
+@media (max-width: 700px) {
+    .login-layout {
+        grid-template-columns: 1fr;
+        margin: 20px auto;
+    }
+
+    .login-welcome {
+        padding: 25px;
+        text-align: center;
+    }
+
+    .login-welcome h2 {
+        font-size: 28px;
+    }
+
+    .login-form-panel {
+        padding: 30px 22px;
+    }
+}
+
+
+/* Disabled login controls */
+.login-form-panel input:disabled {
+    background-color: #e5e5e5;
+    color: #777;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.login-form-panel button:disabled {
+    background-color: #888;
+    cursor: not-allowed;
+    opacity: 0.7;
+    transform: none;
+}
+
+
+/* Login lockout countdown */
+.login-form-panel input:disabled {
+    background-color: #e5e5e5;
+    color: #777;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.login-form-panel button:disabled {
+    background-color: #888;
+    cursor: not-allowed;
+    opacity: 0.7;
+    transform: none;
+}
+
+#lock-message {
+    text-align: center;
+    margin: 15px 0;
+    padding: 12px;
+}
+
+#lock-message p {
+    margin-bottom: 0;
+}
+
+#countdown {
+    font-size: 20px;
+    color: #e63946;
+    font-weight: bold;
+}
+
+
+/* Login lockout styling */
+.login-form-panel input:disabled {
+    background-color: #e5e5e5;
+    color: #777;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.login-form-panel button:disabled {
+    background-color: #888;
+    cursor: not-allowed;
+    opacity: 0.7;
+    transform: none;
+}
+
+#lock-message {
+    text-align: center;
+    margin: 15px 0;
+    padding: 12px;
+}
+
+#lock-message p {
+    margin-bottom: 0;
+}
+
+#countdown {
+    font-size: 20px;
+    color: #e63946;
+    font-weight: bold;
+}

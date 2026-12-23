@@ -1,0 +1,18 @@
+# Database credentials
+db.php
+
+# Temporary testing files
+test_db.php
+
+# Environment secrets
+.env
+.env.*
+
+# Logs and backups
+*.log
+*.bak
+*.sql
+
+# Operating system files
+.DS_Store
+Thumbs.db
